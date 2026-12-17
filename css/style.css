@@ -1,0 +1,24 @@
+/* ЛР №7. Галерея та форма зворотного зв'язку */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #0f172a; color: #e2e8f0; }
+header { text-align: center; padding: 24px 16px 8px; }
+h1 { margin: 0 0 6px; color: #fff; }
+a { color: #93c5fd; }
+.links { font-size: 14px; }
+main { max-width: 1128px; margin: 0 auto; padding: 16px; }
+.gallery { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.gallery-item { width: calc((100% - 48px) / 3); border-radius: 8px; overflow: hidden; background: #1e293b; box-shadow: 0 4px 12px rgba(0, 0, 0, .4); transition: transform .25s; }
+.gallery-item:hover { transform: scale(1.04); }
+.gallery-link { display: block; text-decoration: none; }
+.gallery-image { display: block; width: 100%; height: 200px; object-fit: cover; cursor: zoom-in; }
+.gallery-caption { padding: 8px 10px; font-size: 14px; color: #cbd5e1; }
+@media (max-width: 860px) { .gallery-item { width: calc((100% - 24px) / 2); } }
+@media (max-width: 520px) { .gallery-item { width: 100%; } }
+
+/* форма зворотного зв'язку */
+.feedback-form { max-width: 420px; margin: 32px auto; padding: 24px; background: #1e293b; border-radius: 12px; display: grid; gap: 16px; }
+.feedback-form label { display: grid; gap: 6px; font-weight: bold; }
+.feedback-form input, .feedback-form textarea { font: inherit; padding: 10px 12px; border: 1px solid #475569; border-radius: 8px; background: #0f172a; color: #fff; resize: vertical; }
+.feedback-form input:focus, .feedback-form textarea:focus { outline: 2px solid #3b82f6; }
+.feedback-form button { font: inherit; font-weight: bold; padding: 10px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; }
+.feedback-form button:hover { background: #1d4ed8; }
